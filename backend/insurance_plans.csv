@@ -1,0 +1,8 @@
+plan_id,plan_name,description,perils_covered,deductible_pct,base_rate_pct,max_coverage
+P1,Essential Home,Core protection for homeowners against common weather perils.,"rainfall,flood,storm,lightning",1.0,0.18,750000
+P2,Comprehensive Home+,Broader coverage incl. landslide and limited earthquake rider.,"rainfall,flood,storm,lightning,landslide,earthquake",0.75,0.24,1500000
+P3,Coastal Shield,For coastal & hurricane-exposed properties with storm surge.,"storm,flood,rainfall,lightning,tsunami",1.5,0.3,2000000
+P4,Quake & Slide,Focused protection for seismic and slope hazards.,"earthquake,landslide,storm,lightning",2.0,0.28,2500000
+P5,Alpine & Winter,For mountain regions with snow and avalanche exposure.,"avalanche,snowstorm,storm,landslide,lightning",1.2,0.22,1200000
+V1,Auto Essential,"Standard vehicle coverage for liability, collision and theft.","collision,theft,fire,weather",1.0,8.0,150000
+V2,Auto Telematics+,Usage-based pricing with IoT driving behavior analytics.,"collision,theft,fire,weather,glass",0.8,7.0,200000
